@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  movie-ai-app:
+    build: .
+    ports:
+      - "5000:5000"
+    environment:
+      - DASHSCOPE_API_KEY=your_api_key_here
+    volumes:
+      - ./backend/poster_cache:/app/poster_cache
+    restart: always

@@ -1,0 +1,38 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineAI - 电影智能创作平台</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/iconify-icon@1.0.8/dist/iconify-icon.min.js"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <iconify-icon icon="lucide:clapperboard" width="28"></iconify-icon>
+                <span>CineAI</span>
+            </a>
+            <div class="search-box">
+                <iconify-icon icon="lucide:search" class="search-icon"></iconify-icon>
+                <input type="text" placeholder="搜索电影名称…" id="searchInput">
+            </div>
+            <div class="header-meta" id="corpusStatus">加载中…</div>
+        </div>
+    </header>
+
+    <main class="page-main">
+        <h1 class="page-title">选择电影</h1>
+        <p class="page-subtitle">电影库来自豆瓣 Top250 · 影评 / 推荐语 / 海报均由通义 AI 实时生成，每次结果不同</p>
+        <div class="categories" id="categories"></div>
+        <div class="movie-grid" id="movieGrid"></div>
+    </main>
+
+    <footer class="site-footer">
+        CineAI · 综合课程设计 · 通义千问 + 通义万相 · 电影数据：豆瓣
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
+

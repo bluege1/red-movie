@@ -1,0 +1,78 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>电影详情 - CineAI</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/iconify-icon@1.0.8/dist/iconify-icon.min.js"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <iconify-icon icon="lucide:clapperboard" width="28"></iconify-icon>
+                <span>CineAI</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="page-main">
+        <a href="index.html" class="back-link">
+            <iconify-icon icon="lucide:arrow-left" width="18"></iconify-icon> 返回电影库
+        </a>
+        <div class="detail-layout">
+            <div class="detail-poster">
+                <img id="posterImg" src="" alt="">
+            </div>
+            <div class="detail-main">
+                <div class="genre-tags" id="genreTags"></div>
+                <h1 id="movieTitle"></h1>
+                <p class="page-subtitle" id="movieYearLang"></p>
+                <div class="detail-meta-row">
+                    <div class="meta-block">
+                        <div class="label">豆瓣评分</div>
+                        <div class="value gold" id="rating"></div>
+                    </div>
+                    <div class="meta-block">
+                        <div class="label">时长</div>
+                        <div class="value" id="duration"></div>
+                    </div>
+                    <div class="meta-block">
+                        <div class="label">语言</div>
+                        <div class="value" id="language"></div>
+                    </div>
+                </div>
+                <div class="cast-block">
+                    <h3>导演</h3>
+                    <p id="director"></p>
+                    <h3>主演</h3>
+                    <p id="stars"></p>
+                </div>
+                <p class="description" id="description"></p>
+
+                <section class="ai-panel">
+                    <h2>AI 创作</h2>
+                    <p class="page-subtitle" style="margin-top:-8px">内容由通义千问 / 万相实时生成，每次点击结果均不同</p>
+                    <div class="action-grid">
+                        <button class="btn-ai btn-review" id="reviewBtn">
+                            <iconify-icon icon="lucide:message-square" width="20"></iconify-icon>
+                            生成风格影评
+                        </button>
+                        <button class="btn-ai btn-tagline" id="taglineBtn">
+                            <iconify-icon icon="lucide:megaphone" width="20"></iconify-icon>
+                            生成推荐语
+                        </button>
+                        <button class="btn-ai btn-poster" id="posterBtn">
+                            <iconify-icon icon="lucide:palette" width="20"></iconify-icon>
+                            生成风格海报
+                        </button>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
+

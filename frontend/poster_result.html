@@ -1,0 +1,45 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 海报生成 - CineAI</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/iconify-icon@1.0.8/dist/iconify-icon.min.js"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="logo"><iconify-icon icon="lucide:clapperboard" width="28"></iconify-icon><span>CineAI</span></a>
+        </div>
+    </header>
+    <main class="page-main result-page">
+        <a href="detail.html" class="back-link" id="backToDetail"><iconify-icon icon="lucide:arrow-left" width="18"></iconify-icon> 返回详情</a>
+        <div class="result-header"><h1>AI 风格海报</h1><p class="page-subtitle" id="posterMovieTitle"></p></div>
+        <div class="result-layout">
+            <div class="result-image-area">
+                <img id="generatedPoster" alt="Generated Poster">
+                <div class="loading-overlay" id="loadingOverlay"><div class="spinner"></div><p>正在生成海报…</p></div>
+            </div>
+            <aside class="result-sidebar">
+                <h3>选择视觉风格</h3>
+                <div class="style-switch" id="styleSwitch">
+                    <div class="style-chip active" data-style="赛博朋克">赛博朋克</div>
+                    <div class="style-chip" data-style="复古胶片">复古胶片</div>
+                    <div class="style-chip" data-style="极简主义">极简主义</div>
+                    <div class="style-chip" data-style="水彩手绘">水彩手绘</div>
+                    <div class="style-chip" data-style="波普艺术">波普艺术</div>
+                    <div class="style-chip" data-style="中国水墨">中国水墨</div>
+                </div>
+                <div class="result-actions">
+                    <button id="savePosterBtn"><iconify-icon icon="lucide:download" width="18"></iconify-icon> 保存</button>
+                    <button id="regeneratePosterBtn" class="primary"><iconify-icon icon="lucide:refresh-cw" width="18"></iconify-icon> 重新生成</button>
+                </div>
+                <p class="source-badge" id="posterSource"></p>
+            </aside>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
+

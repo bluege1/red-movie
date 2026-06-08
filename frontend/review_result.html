@@ -1,0 +1,43 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 影评 - CineAI</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/iconify-icon@1.0.8/dist/iconify-icon.min.js"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="logo"><iconify-icon icon="lucide:clapperboard" width="28"></iconify-icon><span>CineAI</span></a>
+        </div>
+    </header>
+    <main class="page-main result-page">
+        <a href="detail.html" class="back-link" id="backToDetail"><iconify-icon icon="lucide:arrow-left" width="18"></iconify-icon> 返回详情</a>
+        <div class="result-header"><h1>AI 风格影评</h1><p class="page-subtitle" id="reviewMovieTitle"></p></div>
+        <div class="result-layout">
+            <div class="review-card" id="reviewCard">
+                <span class="review-style-badge" id="reviewStyleBadge"></span>
+                <p class="review-text" id="reviewText"></p>
+                <div class="loading-overlay" id="loadingOverlay"><div class="spinner"></div><p>通义千问正在撰写…</p></div>
+                <p class="source-badge" id="reviewSource"></p>
+            </div>
+            <aside class="result-sidebar">
+                <h3>选择文案风格</h3>
+                <div class="style-switch review-style-switch" id="reviewStyleSwitch">
+                    <div class="style-chip active" data-style="专业影评人">专业影评人</div>
+                    <div class="style-chip" data-style="幽默吐槽">幽默吐槽</div>
+                    <div class="style-chip" data-style="小红书安利">小红书安利</div>
+                </div>
+                <div class="result-actions">
+                    <button id="copyReviewBtn"><iconify-icon icon="lucide:copy" width="18"></iconify-icon> 复制</button>
+                    <button id="regenerateReviewBtn" class="primary"><iconify-icon icon="lucide:refresh-cw" width="18"></iconify-icon> 重新生成</button>
+                </div>
+            </aside>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
+
